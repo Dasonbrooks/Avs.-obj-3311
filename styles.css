@@ -1,0 +1,261 @@
+body {
+  background-image: url("Idaho_State_Football_Logo.png");
+  background-size: contain; /* keeps logo clear and centered */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* keeps it in place while scrolling */
+  background-color: black; /* fallback color */
+  color: white; /* ensures text is readable */
+}
+/* ====== GLOBAL RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ====== BACKGROUND ====== */
+body {
+  background: url('Idaho_State_Football_Logo.png') no-repeat center center fixed;
+  background-size: contain;
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  border-bottom: 3px solid #f76902;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-weight: 900;
+  font-size: 1.4rem;
+  color: #f76902;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover, nav a.active {
+  color: #f76902;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  text-align: center;
+  padding: 6rem 1rem 4rem;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #f76902;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  color: #fff;
+}
+
+/* ====== DASHBOARD CARDS ====== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.85);
+  border: 2px solid #f76902;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  color: #f76902;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  color: #ddd;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  background-color: #f76902;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #ffa040;
+}
+
+/* ====== NEWS SECTION ====== */
+.news {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+}
+
+.news h2 {
+  color: #f76902;
+  margin-bottom: 1rem;
+}
+
+.news ul {
+  list-style-type: none;
+}
+
+.news li {
+  margin: 0.5rem 0;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: rgba(0, 0, 0, 0.9);
+  text-align: center;
+  padding: 1rem;
+  color: #aaa;
+  font-size: 0.9rem;
+  border-top: 2px solid #f76902;
+}
+/* ====== MY STATS PAGE ====== */
+
+.profile {
+  background: rgba(0, 0, 0, 0.8);
+  border-left: 4px solid #f76902;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  max-width: 700px;
+  border-radius: 10px;
+}
+
+.profile h2 {
+  color: #f76902;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.profile-info p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #fff;
+}
+
+.stats-table {
+  text-align: center;
+  margin: 2rem auto;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 900px;
+  border: 2px solid #f76902;
+}
+
+.stats-table h2 {
+  color: #f76902;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+}
+
+th, td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #333;
+}
+
+th {
+  background-color: #f76902;
+  color: #000;
+}
+
+tr:hover {
+  background: rgba(247, 105, 2, 0.15);
+}
+
+.chart-placeholder {
+  background: rgba(255, 255, 255, 0.05);
+  color: #f76902;
+  text-align: center;
+  align-items: center;
+  padding: 3rem;
+  margin: 2rem auto;
+  border-radius: 12px;
+  max-width: 800px;
+  border: 1px dashed #f76902;
+}
+
+.actions {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.actions .btn {
+  margin: 0.5rem;
+}
+
+.actions .btn.secondary {
+  background-color: transparent;
+  border: 2px solid #f76902;
+}
+
+.actions .btn.secondary:hover {
+  background-color: #f76902;
+  color: #000;
+}
+/* Center the lift form */
+.form-container {
+  display: flex;
+  justify-content: center; /* horizontal centering */
+  align-items: center;     /* vertical centering */
+  min-height: 100vh;       /* full viewport height */
+  padding: 2rem;           /* optional spacing for small screens */
+}
+
+.form-container .card {
+  width: 100%;
+  max-width: 400px;        /* keeps form from stretching too wide */
+  padding: 2rem;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.85);
+  border: 2px solid #f76902;
+  color: #fff;
+}
